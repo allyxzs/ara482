@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="18" fill="#2b2f33"/>
+  <path d="M8 8 h144 v12 H8 z" fill="#1c1f23"/>
+  <g fill="#f2b705">
+    <path d="M14 8 h12 l-7 12 H7 z"/><path d="M42 8 h12 l-7 12 H35 z"/>
+    <path d="M70 8 h12 l-7 12 H63 z"/><path d="M98 8 h12 l-7 12 H91 z"/>
+    <path d="M126 8 h12 l-7 12 h-12 z"/>
+  </g>
+  <!-- pórtico da prensa -->
+  <rect x="26" y="30" width="108" height="16" fill="#4a5058" stroke="#14171a" stroke-width="3"/>
+  <rect x="26" y="30" width="14" height="104" fill="#3d434c" stroke="#14171a" stroke-width="3"/>
+  <rect x="120" y="30" width="14" height="104" fill="#3d434c" stroke="#14171a" stroke-width="3"/>
+  <!-- cilindro, haste e sapata -->
+  <rect x="64" y="46" width="32" height="22" fill="#565e68" stroke="#14171a" stroke-width="3"/>
+  <rect x="74" y="68" width="12" height="18" fill="#cfd6de" stroke="#14171a" stroke-width="3"/>
+  <rect x="48" y="86" width="64" height="12" fill="#6a727d" stroke="#14171a" stroke-width="3"/>
+  <!-- material prensado -->
+  <rect x="52" y="108" width="56" height="12" fill="#e8e0c8" stroke="#14171a" stroke-width="3"/>
+  <path d="M58 114 h44" stroke="#b3392e" stroke-width="3"/>
+  <!-- mesa zebrada e base -->
+  <rect x="40" y="120" width="80" height="10" fill="#f2b705" stroke="#14171a" stroke-width="3"/>
+  <path d="M52 120 l-6 10 M72 120 l-6 10 M92 120 l-6 10 M112 120 l-6 10" stroke="#1c1f23" stroke-width="5"/>
+  <rect x="26" y="130" width="108" height="10" fill="#31363d" stroke="#14171a" stroke-width="3"/>
+  <!-- manômetro -->
+  <circle cx="122" cy="58" r="17" fill="#e8e0c8" stroke="#14171a" stroke-width="3"/>
+  <path d="M122 58 L133 47" stroke="#b3392e" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="122" cy="58" r="3" fill="#14171a"/>
+  <text x="80" y="155" text-anchor="middle" font-family="monospace" font-size="12" font-weight="bold" fill="#f2b705">482</text>
+</svg>
