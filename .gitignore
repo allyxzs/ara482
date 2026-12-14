@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/ara482-bin
+*.gz
+*.zlib
+*.deflate
+.DS_Store

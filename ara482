@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lançador do ARA 482 Compressor: roda o código Go desta pasta.
+set -e
+cd "$(dirname "$0")"
+exec go run . "$@"
